@@ -1,0 +1,11 @@
+# netlify.toml
+# Tells Netlify where your functions live and routes /api/ai → the function.
+
+[build]
+  publish = "."
+  functions = "netlify/functions"
+
+[[redirects]]
+  from = "/api/ai"
+  to = "/.netlify/functions/ai"
+  status = 200
